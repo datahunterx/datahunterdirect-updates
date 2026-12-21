@@ -1,19 +1,21 @@
-# DataHunterDirect
+# 數據獵手 iPhone 小工具
 
 在 iPhone 主畫面查看數據獵手多空推薦。需要 Scriptable 和數據獵手會員帳號。
 
+如果你已在使用支援自動更新的舊名稱腳本，可以繼續使用，不需重新匯入。
+
 ## 安裝或從舊版升級
 
-1. 安裝 [Scriptable](https://apps.apple.com/tw/app/scriptable/id1405459188)，再[下載 DataHunterDirect.scriptable](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/DataHunterDirect.scriptable)。如果 Safari 顯示文字，長按下載連結並選擇下載連結檔案。
-2. 在「檔案」中分享給 Scriptable 並匯入，執行一次。若跳出網路提示，允許連線到 raw.githubusercontent.com 讀取更新，以及 www.datahunterx.com 讀取會員資料及榜單。請只在 Scriptable 內的登入視窗輸入帳密。
-3. 新增 Scriptable 小工具，或長按既有小工具並選「編輯小工具」。Script 選剛匯入的版本，Parameter 可填 15m、1h、4h，留空預設 1h。若桌面有多個小工具，每個都要指定新腳本。
-4. 有效登入、佈景與時框設定可沿用。請勿在舊版清除此機登入。已登入時，在 Scriptable 執行腳本可查看選單標題中的版本號。
+1. 安裝 [Scriptable](https://apps.apple.com/tw/app/scriptable/id1405459188)，再[下載數據獵手.scriptable](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)。如果 Safari 顯示文字，長按下載連結並選擇下載連結檔案。
+2. 在「檔案」中分享給 Scriptable 並匯入，點「數據獵手」執行。若跳出網路提示，允許連線到 raw.githubusercontent.com 讀取更新，以及 www.datahunterx.com 讀取會員資料及榜單。請只在 Scriptable 內的登入視窗輸入帳密。
+3. 新增 Scriptable 小工具，或長按既有小工具並選「編輯小工具」。Script 選「數據獵手」，Parameter 可填 15m、1h、4h，留空預設 1h。若桌面有多個小工具，每個都要指定新腳本。
+4. 有效登入、佈景與時框設定可沿用。請勿在舊版清除此機登入。登入後，在 Scriptable 執行「數據獵手」，點「檢查更新」確認版本。若已下載新版，再執行一次即可套用。
 
 小型顯示多空各第一名。中大型各顯示最多三名，支援互動時點 Logo 可切換佈景，右上角可切換時框。
 
 ## 更新方式
 
-首次執行及其後每隔至少六小時，在腳本執行時檢查一次更新。實際刷新由 iOS 排程。安裝檔內建 v1，首次發布的簽署更新為 v2。一般功能更新不需要再匯入。更換安裝程式、驗簽金鑰或下載位址時可能需要重新匯入。
+首次執行及其後每隔至少六小時，在腳本執行時檢查一次更新。實際刷新由 iOS 排程。首次執行時請保持網路連線，以取得最新的簽署版本。一般功能更新不需要再匯入。更換安裝程式、驗簽金鑰或下載位址時可能需要重新匯入。
 
 只安裝通過 Ed25519 簽章驗證的較新版本。無法下載時繼續使用已安裝的程式。更新請求不附帶會員帳號、密碼或工作階段。請勿將帳密或腳本內的工作階段傳給他人。
 
