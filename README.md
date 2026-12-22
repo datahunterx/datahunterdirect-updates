@@ -4,9 +4,9 @@
 
 - [推薦榜 v12 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)
 - [異常警報 v14 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E7%95%B0%E5%B8%B8%E8%AD%A6%E5%A0%B1.scriptable)
-- [趨勢訊號 v4 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E8%B6%A8%E5%8B%A2%E8%A8%8A%E8%99%9F.scriptable)
+- [數據獵手訊號 v4 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E8%A8%8A%E8%99%9F.scriptable)
 
-趨勢訊號首次使用需單獨匯入「數據獵手趨勢訊號」。Parameter 留空預設 15m，支援互動的中型及大型小工具可點 5M 或 15M 切換。填入 5m 或 15m 可固定時框。具數據訊號權限的會員可在支援互動的中型或大型小工具點擊「趨勢訊號」切換到「數據訊號」，再次點擊標題即可切回。兩種尺寸共用選擇，小型和鎖定畫面維持趨勢訊號。中型及大型採用較大字體，顯示最新三筆進行中訊號的入場、止盈及止損價格。滿三筆時會收起結單列。行情隨 iOS 排程更新，缺少近期報價時顯示「—」。百分比為相對入場價的價格漲跌幅，做空時價格下跌也顯示負值。
+首次使用請匯入「數據獵手訊號」。已安裝「數據獵手趨勢訊號」的會員可以繼續使用原腳本與自動更新，不必重新下載。Parameter 留空預設 15m，支援互動的中型及大型小工具可點 5M 或 15M 切換。填入 5m 或 15m 可固定時框。具數據訊號權限的會員可在支援互動的中型或大型小工具點擊「趨勢訊號」切換到「數據訊號」，再次點擊標題即可切回。兩種尺寸共用選擇，小型和鎖定畫面維持趨勢訊號。中型及大型採用較大字體，顯示最新三筆進行中訊號的入場、止盈及止損價格。滿三筆時會收起結單列。行情隨 iOS 排程更新，缺少近期報價時顯示「—」。百分比為相對入場價的價格漲跌幅，做空時價格下跌也顯示負值。
 
 三款小工具可分開安裝和更新。已安裝自動更新版的用戶，可在 Scriptable 分別執行已安裝的腳本，選「檢查更新」，下載完成後再各執行一次。若要測試自動更新，請保留原來的腳本。
 
