@@ -2,9 +2,9 @@
 
 在 iPhone 主畫面或鎖定畫面查看推薦榜、異常警報和趨勢訊號。需要 Scriptable 和數據獵手會員帳號。
 
-- [推薦榜 v11 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)
-- [異常警報 v13 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E7%95%B0%E5%B8%B8%E8%AD%A6%E5%A0%B1.scriptable)
-- [趨勢訊號 v1 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E8%B6%A8%E5%8B%A2%E8%A8%8A%E8%99%9F.scriptable)
+- [推薦榜 v12 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)
+- [異常警報 v14 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E7%95%B0%E5%B8%B8%E8%AD%A6%E5%A0%B1.scriptable)
+- [趨勢訊號 v2 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E8%B6%A8%E5%8B%A2%E8%A8%8A%E8%99%9F.scriptable)
 
 趨勢訊號首次使用需單獨匯入「數據獵手趨勢訊號」。Parameter 留空預設 15m，支援互動的中型及大型小工具可點 5M 或 15M 切換。填入 5m 或 15m 可固定時框。百分比為相對入場價的價格漲跌幅，做空時價格下跌也顯示負值。
 
