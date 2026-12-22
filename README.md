@@ -2,8 +2,8 @@
 
 在 iPhone 主畫面或鎖定畫面查看推薦榜和異常警報。需要 Scriptable 和數據獵手會員帳號。
 
-- [推薦榜 v7 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)
-- [異常警報 v9 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E7%95%B0%E5%B8%B8%E8%AD%A6%E5%A0%B1.scriptable)
+- [推薦榜 v8 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)
+- [異常警報 v10 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E7%95%B0%E5%B8%B8%E8%AD%A6%E5%A0%B1.scriptable)
 
 兩款小工具可分開安裝和更新。已安裝自動更新版的用戶，可在 Scriptable 分別執行兩個腳本，選「檢查更新」，下載完成後再各執行一次。若要測試自動更新，請保留原來的腳本。
 
@@ -19,6 +19,8 @@
 4. 有效登入、佈景與時框設定可沿用。請勿在舊版清除此機登入。登入後，在 Scriptable 執行「數據獵手」，點「檢查更新」確認版本。若已下載新版，再執行一次即可套用。
 
 小型顯示多空各第一名。中大型各顯示最多三名，支援互動時點 Logo 可切換佈景，右上角可切換時框。
+
+會員到期時，小工具會停止取得新榜單。看到到期提示後，點擊開啟網站，登入後到「我的」查看續訂。網站原有的續訂寬限期不適用於小工具。續訂完成且登入仍有效時，下次刷新會恢復顯示。實際刷新時間由 iOS 安排。
 
 ## 更新方式
 
