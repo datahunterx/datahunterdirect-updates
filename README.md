@@ -2,8 +2,8 @@
 
 在 iPhone 主畫面或鎖定畫面查看推薦榜和異常警報。需要 Scriptable 和數據獵手會員帳號。
 
-- [推薦榜 v10 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)
-- [異常警報 v12 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E7%95%B0%E5%B8%B8%E8%AD%A6%E5%A0%B1.scriptable)
+- [推薦榜 v11 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)
+- [異常警報 v13 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E7%95%B0%E5%B8%B8%E8%AD%A6%E5%A0%B1.scriptable)
 
 兩款小工具可分開安裝和更新。已安裝自動更新版的用戶，可在 Scriptable 分別執行兩個腳本，選「檢查更新」，下載完成後再各執行一次。若要測試自動更新，請保留原來的腳本。
 
