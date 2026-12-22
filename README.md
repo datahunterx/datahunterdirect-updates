@@ -1,19 +1,22 @@
 # 數據獵手 iPhone 小工具
 
-在 iPhone 主畫面或鎖定畫面查看推薦榜和異常警報。需要 Scriptable 和數據獵手會員帳號。
+在 iPhone 主畫面或鎖定畫面查看推薦榜、異常警報和趨勢訊號。需要 Scriptable 和數據獵手會員帳號。
 
 - [推薦榜 v11 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)
 - [異常警報 v13 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E7%95%B0%E5%B8%B8%E8%AD%A6%E5%A0%B1.scriptable)
+- [趨勢訊號 v1 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E8%B6%A8%E5%8B%A2%E8%A8%8A%E8%99%9F.scriptable)
 
-兩款小工具可分開安裝和更新。已安裝自動更新版的用戶，可在 Scriptable 分別執行兩個腳本，選「檢查更新」，下載完成後再各執行一次。若要測試自動更新，請保留原來的腳本。
+趨勢訊號首次使用需單獨匯入「數據獵手趨勢訊號」。Parameter 留空預設 15m，支援互動的中型及大型小工具可點 5M 或 15M 切換。填入 5m 或 15m 可固定時框。百分比為相對入場價的價格漲跌幅，做空時價格下跌也顯示負值。
 
-新版共用小工具登入。舊登入仍有效時會嘗試自動轉移，若提示登入，請在 Scriptable 內重新登入。從任一新版小工具登出，另一款新版也會登出。
+三款小工具可分開安裝和更新。已安裝自動更新版的用戶，可在 Scriptable 分別執行已安裝的腳本，選「檢查更新」，下載完成後再各執行一次。若要測試自動更新，請保留原來的腳本。
+
+新版共用小工具登入。舊登入仍有效時會嘗試自動轉移，若提示登入，請在 Scriptable 內重新登入。從任一新版小工具登出，其他共用登入的小工具也會登出。
 
 如果你已在使用支援自動更新的舊名稱腳本，可以繼續使用，不需重新匯入。
 
-兩款更新後會在版本落後或更新失敗時顯示更新入口，並自動重試。
+三款更新後會在版本落後或更新失敗時顯示更新入口，並自動重試。
 
-## 安裝或從舊版升級
+## 推薦榜安裝或從舊版升級
 
 1. 安裝 [Scriptable](https://apps.apple.com/tw/app/scriptable/id1405459188)，再[下載數據獵手.scriptable](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)。如果 Safari 顯示文字，長按下載連結並選擇下載連結檔案。
 2. 在「檔案」中分享給 Scriptable 並匯入，點「數據獵手」執行。若跳出網路提示，允許連線到 raw.githubusercontent.com 讀取更新，以及 www.datahunterx.com 讀取會員資料及榜單。請只在 Scriptable 內的登入視窗輸入帳密。
