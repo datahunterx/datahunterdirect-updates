@@ -2,13 +2,15 @@
 
 在 iPhone 主畫面或鎖定畫面查看推薦榜、異常警報和趨勢訊號。需要 Scriptable 和數據獵手會員帳號。
 
-- [推薦榜 v13 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)
-- [異常警報 v15 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E7%95%B0%E5%B8%B8%E8%AD%A6%E5%A0%B1.scriptable)
-- [數據獵手訊號 v5 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E8%A8%8A%E8%99%9F.scriptable)
+- [推薦榜 v14 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B.scriptable)
+- [異常警報 v16 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E7%95%B0%E5%B8%B8%E8%AD%A6%E5%A0%B1.scriptable)
+- [數據獵手訊號 v6 下載](https://raw.githubusercontent.com/datahunterx/datahunterdirect-updates/main/%E6%95%B8%E6%93%9A%E7%8D%B5%E6%89%8B%E8%A8%8A%E8%99%9F.scriptable)
 
 首次使用請匯入「數據獵手訊號」。已安裝「數據獵手趨勢訊號」的會員可以繼續使用原腳本與自動更新，不必重新下載。Parameter 留空預設 15m，支援互動的中型及大型小工具可點 5M 或 15M 切換。填入 5m 或 15m 可固定時框。具數據訊號權限的會員可在支援互動的中型或大型小工具點擊「趨勢訊號」切換到「數據訊號」，再次點擊標題即可切回。兩種尺寸共用選擇，小型和鎖定畫面維持趨勢訊號。中型及大型採用較大字體，顯示最新三筆進行中訊號的入場、止盈及止損價格。滿三筆時會收起結單列。行情隨 iOS 排程更新，缺少近期報價時顯示「—」。百分比為相對入場價的價格漲跌幅，做空時價格下跌也顯示負值。
 
 三款小工具新增「霧面玻璃」和「透明」，共八款佈景。可從 Scriptable 的佈景主題選單選擇，支援互動的中大型小工具也能點 Logo 輪替。原生透明需要 iOS 27.2 以上和支援此功能的 Scriptable，其他環境使用深色漸層。
+
+更新檔下載完成後，請重新執行並開啟預覽。成功顯示後，下一次連線讀取資料才會回報更新完成。若持續回退，請先點「檢查更新」，仍無法載入時再重新匯入。
 
 三款小工具可分開安裝和更新。已安裝自動更新版的用戶，可在 Scriptable 分別執行已安裝的腳本，選「檢查更新」，下載完成後再各執行一次。若要測試自動更新，請保留原來的腳本。
 
